@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="331" viewBox="0 0 860 331" role="img" aria-labelledby="title desc"><title id="title">Compare two solutions on the same unseen rows</title><desc id="desc">Each of ten splits fits iterative and direct least squares on identical training data.</desc>
+<rect x="0" y="0" width="860" height="331" rx="0" fill="#fafaf6" stroke="none"/>
+<path d="M26,68 L834,68" fill="none" stroke="#c6d4d2" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="26" y="45" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="650" fill="#172d35" text-anchor="start">Compare two solutions on the same unseen rows</text>
+<text x="28" y="102" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#08685f" text-anchor="start">442 ROWS × 10 FEATURES</text>
+<text x="28" y="131" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="650" fill="#172d35" text-anchor="start">One split per seed</text>
+<rect x="29" y="151" width="10" height="11" rx="1" fill="#83bcb0" stroke="none"/>
+<rect x="29" y="164" width="10" height="11" rx="1" fill="#83bcb0" stroke="none"/>
+<rect x="29" y="177" width="10" height="11" rx="1" fill="#83bcb0" stroke="none"/>
+<rect x="29" y="190" width="10" height="11" rx="1" fill="#83bcb0" stroke="none"/>
+<rect x="29" y="203" width="10" height="11" rx="1" fill="#83bcb0" stroke="none"/>
+<rect x="29" y="216" width="10" height="11" rx="1" fill="#83bcb0" stroke="none"/>
+<rect x="41" y="151" width="10" height="11" rx="1" fill="#83bcb0" stroke="none"/>
+<rect x="41" y="164" width="10" height="11" rx="1" fill="#83bcb0" stroke="none"/>
+<rect x="41" y="177" width="10" height="11" rx="1" fill="#83bcb0" stroke="none"/>
+<rect x="41" y="190" width="10" height="11" rx="1" fill="#83bcb0" stroke="none"/>
+<rect x="41" y="203" width="10" height="11" rx="1" fill="#83bcb0" stroke="none"/>
+<rect x="41" y="216" width="10" height="11" rx="1" fill="#83bcb0" stroke="none"/>
+<rect x="53" y="151" width="10" height="11" rx="1" fill="#28558a" stroke="none"/>
+<rect x="53" y="164" width="10" height="11" rx="1" fill="#28558a" stroke="none"/>
+<rect x="53" y="177" width="10" height="11" rx="1" fill="#28558a" stroke="none"/>
+<rect x="53" y="190" width="10" height="11" rx="1" fill="#28558a" stroke="none"/>
+<rect x="53" y="203" width="10" height="11" rx="1" fill="#28558a" stroke="none"/>
+<rect x="53" y="216" width="10" height="11" rx="1" fill="#28558a" stroke="none"/>
+<rect x="65" y="151" width="10" height="11" rx="1" fill="#83bcb0" stroke="none"/>
+<rect x="65" y="164" width="10" height="11" rx="1" fill="#83bcb0" stroke="none"/>
+<rect x="65" y="177" width="10" height="11" rx="1" fill="#83bcb0" stroke="none"/>
+<rect x="65" y="190" width="10" height="11" rx="1" fill="#83bcb0" stroke="none"/>
+<rect x="65" y="203" width="10" height="11" rx="1" fill="#83bcb0" stroke="none"/>
+<rect x="65" y="216" width="10" height="11" rx="1" fill="#83bcb0" stroke="none"/>
+<rect x="77" y="151" width="10" height="11" rx="1" fill="#83bcb0" stroke="none"/>
+<rect x="77" y="164" width="10" height="11" rx="1" fill="#83bcb0" stroke="none"/>
+<rect x="77" y="177" width="10" height="11" rx="1" fill="#83bcb0" stroke="none"/>
+<rect x="77" y="190" width="10" height="11" rx="1" fill="#83bcb0" stroke="none"/>
+<rect x="77" y="203" width="10" height="11" rx="1" fill="#83bcb0" stroke="none"/>
+<rect x="77" y="216" width="10" height="11" rx="1" fill="#83bcb0" stroke="none"/>
+<rect x="89" y="151" width="10" height="11" rx="1" fill="#83bcb0" stroke="none"/>
+<rect x="89" y="164" width="10" height="11" rx="1" fill="#83bcb0" stroke="none"/>
+<rect x="89" y="177" width="10" height="11" rx="1" fill="#83bcb0" stroke="none"/>
+<rect x="89" y="190" width="10" height="11" rx="1" fill="#83bcb0" stroke="none"/>
+<rect x="89" y="203" width="10" height="11" rx="1" fill="#83bcb0" stroke="none"/>
+<rect x="89" y="216" width="10" height="11" rx="1" fill="#83bcb0" stroke="none"/>
+<rect x="101" y="151" width="10" height="11" rx="1" fill="#83bcb0" stroke="none"/>
+<rect x="101" y="164" width="10" height="11" rx="1" fill="#83bcb0" stroke="none"/>
+<rect x="101" y="177" width="10" height="11" rx="1" fill="#83bcb0" stroke="none"/>
+<rect x="101" y="190" width="10" height="11" rx="1" fill="#83bcb0" stroke="none"/>
+<rect x="101" y="203" width="10" height="11" rx="1" fill="#83bcb0" stroke="none"/>
+<rect x="101" y="216" width="10" height="11" rx="1" fill="#83bcb0" stroke="none"/>
+<rect x="113" y="151" width="10" height="11" rx="1" fill="#83bcb0" stroke="none"/>
+<rect x="113" y="164" width="10" height="11" rx="1" fill="#83bcb0" stroke="none"/>
+<rect x="113" y="177" width="10" height="11" rx="1" fill="#83bcb0" stroke="none"/>
+<rect x="113" y="190" width="10" height="11" rx="1" fill="#83bcb0" stroke="none"/>
+<rect x="113" y="203" width="10" height="11" rx="1" fill="#83bcb0" stroke="none"/>
+<rect x="113" y="216" width="10" height="11" rx="1" fill="#83bcb0" stroke="none"/>
+<rect x="125" y="151" width="10" height="11" rx="1" fill="#28558a" stroke="none"/>
+<rect x="125" y="164" width="10" height="11" rx="1" fill="#28558a" stroke="none"/>
+<rect x="125" y="177" width="10" height="11" rx="1" fill="#28558a" stroke="none"/>
+<rect x="125" y="190" width="10" height="11" rx="1" fill="#28558a" stroke="none"/>
+<rect x="125" y="203" width="10" height="11" rx="1" fill="#28558a" stroke="none"/>
+<rect x="125" y="216" width="10" height="11" rx="1" fill="#28558a" stroke="none"/>
+<rect x="137" y="151" width="10" height="11" rx="1" fill="#83bcb0" stroke="none"/>
+<rect x="137" y="164" width="10" height="11" rx="1" fill="#83bcb0" stroke="none"/>
+<rect x="137" y="177" width="10" height="11" rx="1" fill="#83bcb0" stroke="none"/>
+<rect x="137" y="190" width="10" height="11" rx="1" fill="#83bcb0" stroke="none"/>
+<rect x="137" y="203" width="10" height="11" rx="1" fill="#83bcb0" stroke="none"/>
+<rect x="137" y="216" width="10" height="11" rx="1" fill="#83bcb0" stroke="none"/>
+<text x="29" y="254" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#46616a" text-anchor="start">80% fit  /  20% score</text>
+<polyline points="168.00,180.00 201.00,180.00 201.00,127.00 251.00,127.00" fill="none" stroke="#08685f" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="251.00,127.00 243.00,123.00 243.00,131.00" fill="#08685f"/>
+<polyline points="201.00,180.00 201.00,237.00 251.00,237.00" fill="none" stroke="#08685f" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="251.00,237.00 243.00,233.00 243.00,241.00" fill="#08685f"/>
+<rect x="254" y="98" width="223" height="63" rx="7" fill="#dceee6" stroke="none"/>
+<text x="365.5" y="128.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#08685f" text-anchor="middle">Gradient descent</text>
+<text x="365.5" y="148.5" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#46616a" text-anchor="middle">three fixed learning rates</text>
+<rect x="254" y="205" width="223" height="63" rx="7" fill="#e1ebf7" stroke="none"/>
+<text x="365.5" y="235.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#28558a" text-anchor="middle">Direct least squares</text>
+<text x="365.5" y="255.5" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#46616a" text-anchor="middle">reference for the split</text>
+<polyline points="477.00,129.00 518.00,129.00 518.00,181.00 564.00,181.00" fill="none" stroke="#08685f" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="564.00,181.00 556.00,177.00 556.00,185.00" fill="#08685f"/>
+<polyline points="477.00,237.00 518.00,237.00 518.00,183.00" fill="none" stroke="#28558a" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="518.00,183.00 514.00,191.00 522.00,191.00" fill="#28558a"/>
+<rect x="566" y="146" width="242" height="73" rx="7" fill="#fae7d9" stroke="none"/>
+<text x="687.0" y="181.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#a84025" text-anchor="middle">Held-out MSE</text>
+<text x="687.0" y="201.5" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#46616a" text-anchor="middle">score both weight vectors</text>
+<path d="M28,279 L830,279" fill="none" stroke="#c6d4d2" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="29" y="310" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#46616a" text-anchor="start">Across ten splits, average the update count and each solver’s held-out MSE.</text>
+</svg>
